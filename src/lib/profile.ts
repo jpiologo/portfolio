@@ -17,8 +17,8 @@ export const WHATSAPP_URL = "https://wa.me/5541995927885";
 
 // Labels live in src/i18n (footer.resumes), keyed by id
 export const RESUMES = [
-	{ id: "en", href: "/resume/joao-piologo-resume-en.pdf" },
-	{ id: "ptBr", href: "/resume/joao-piologo-resume-pt-br.pdf" },
+	{ id: "en", href: "/resume/Joao_Piologo_Resume_ENG.pdf" },
+	{ id: "ptBr", href: "/resume/Joao_Piologo_Curriculo-PT.pdf" },
 ] as const;
 
 export const buildContactMailto = (subject: string, body: string) =>
